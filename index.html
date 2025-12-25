@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mamidala Som Praneeth Babu - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Praneeth Babu</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Mamidala Som Praneeth Babu</h1>
+            <p class="hero-subtitle">AI & Data Science | Deep Learning | Network Security</p>
+            <p class="hero-description">B.Tech Student | Published Researcher | Full-Stack Developer</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+            </div>
+            <div class="social-links">
+                <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:mspb23012007@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I'm a 4th semester B.Tech student in Artificial Intelligence and Data Science at Amrita Vishwa Vidyapeetham. I'm passionate about solving complex problems using machine learning, deep learning, and network security technologies.</p>
+                    
+                    <p>With a strong foundation in computer networks, operating systems, and advanced machine learning techniques, I've worked on diverse projects ranging from Deep Reinforcement Learning research to full-stack web development.</p>
+                    
+                    <p>I have hands-on experience with modern development tools and frameworks, and I'm always eager to learn new technologies and contribute to meaningful projects.</p>
+                    
+                    <div class="stats">
+                        <div class="stat">
+                            <h3>6+</h3>
+                            <p>Major Projects</p>
+                        </div>
+                        <div class="stat">
+                            <h3>1</h3>
+                            <p>Published Paper</p>
+                        </div>
+                        <div class="stat">
+                            <h3>7.96</h3>
+                            <p>Average SGPA</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2>Featured Projects</h2>
+            
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Deep Reinforcement Learning for Traffic Control</h3>
+                        <span class="project-tag research">Research</span>
+                    </div>
+                    <p class="project-description">Published peer-reviewed research implementing Deep Q-Network (DQN) for adaptive traffic signal control, achieving 33.94% reduction in vehicle waiting time.</p>
+                    <div class="project-metrics">
+                        <span class="metric">33.94% improvement</span>
+                        <span class="metric">Published paper</span>
+                        <span class="metric">SUMO Simulator</span>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">PyTorch</span>
+                        <span class="tech-tag">DRL</span>
+                        <span class="tech-tag">SUMO</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Multi-Scale Attention U-Net for Image Deblurring</h3>
+                        <span class="project-tag deeplearning">Deep Learning</span>
+                    </div>
+                    <p class="project-description">Implemented advanced encoder-decoder architecture with CBAM attention mechanisms for single-image motion deblurring on GoPro dataset.</p>
+                    <div class="project-metrics">
+                        <span class="metric">PSNR 28.1dB</span>
+                        <span class="metric">SSIM 0.815</span>
+                        <span class="metric">29.8M parameters</span>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">PyTorch</span>
+                        <span class="tech-tag">Attention Mechanisms</span>
+                        <span class="tech-tag">Computer Vision</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Network Security Testing & Analysis</h3>
+                        <span class="project-tag security">Network Security</span>
+                    </div>
+                    <p class="project-description">Comparative analysis of DropTail vs RED queue management using Wireshark, NS2, and Cisco Packet Tracer on 272,000+ packets.</p>
+                    <div class="project-metrics">
+                        <span class="metric">272K+ packets</span>
+                        <span class="metric">Multi-tool validation</span>
+                        <span class="metric">48% improvement</span>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">Wireshark</span>
+                        <span class="tech-tag">NS2</span>
+                        <span class="tech-tag">Packet Tracer</span>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Photovoltaic Array Fault Detection</h3>
+                        <span class="project-tag ml">Machine Learning</span>
+                    </div>
+                    <p class="project-description">Built ensemble stacking classifier using AdaBoost, RandomForest, and GradientBoosting for fault detection in solar panels.</p>
+                    <div class="project-metrics">
+                        <span class="metric">93% accuracy</span>
+                        <span class="metric">0.9457 AUC</span>
+                        <span class="metric">Ensemble method</span>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">scikit-learn</span>
+                        <span class="tech-tag">GridSearchCV</span>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Genomic Cancer Prediction Pipeline</h3>
+                        <span class="project-tag bioinformatics">Bioinformatics</span>
+                    </div>
+                    <p class="project-description">Full-stack ML pipeline for DNA sequence analysis with feature extraction, SQLite database, and interactive CLI with visualizations.</p>
+                    <div class="project-metrics">
+                        <span class="metric">DNA Analysis</span>
+                        <span class="metric">SQLite DB</span>
+                        <span class="metric">CLI Interface</span>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">SQLite</span>
+                        <span class="tech-tag">Data Pipeline</span>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Django ARMS - Airline Reservation System</h3>
+                        <span class="project-tag webdev">Web Development</span>
+                    </div>
+                    <p class="project-description">Full-stack web application with authentication, role-based access control, seat selection, QR generation, and CAPTCHA integration.</p>
+                    <div class="project-metrics">
+                        <span class="metric">1000+ LOC</span>
+                        <span class="metric">Django 4.0.3</span>
+                        <span class="metric">Security features</span>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-tag">Django</span>
+                        <span class="tech-tag">SQLite</span>
+                        <span class="tech-tag">Bootstrap 5</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2>Technical Skills</h2>
+            
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Programming Languages</h3>
+                    <div class="skill-list">
+                        <span class="skill-badge">Python</span>
+                        <span class="skill-badge">C/C++</span>
+                        <span class="skill-badge">Java</span>
+                        <span class="skill-badge">SQL</span>
+                        <span class="skill-badge">Bash</span>
+                        <span class="skill-badge">AWK</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Deep Learning & ML</h3>
+                    <div class="skill-list">
+                        <span class="skill-badge">PyTorch</span>
+                        <span class="skill-badge">TensorFlow</span>
+                        <span class="skill-badge">scikit-learn</span>
+                        <span class="skill-badge">Attention Mechanisms</span>
+                        <span class="skill-badge">Ensemble Methods</span>
+                        <span class="skill-badge">DRL</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Network Security</h3>
+                    <div class="skill-list">
+                        <span class="skill-badge">Wireshark</span>
+                        <span class="skill-badge">NS2</span>
+                        <span class="skill-badge">Cisco Packet Tracer</span>
+                        <span class="skill-badge">TCP/IP</span>
+                        <span class="skill-badge">Protocol Analysis</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Web Development</h3>
+                    <div class="skill-list">
+                        <span class="skill-badge">Django</span>
+                        <span class="skill-badge">HTML/CSS</span>
+                        <span class="skill-badge">Bootstrap</span>
+                        <span class="skill-badge">REST APIs</span>
+                        <span class="skill-badge">SQLite</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Data Analysis</h3>
+                    <div class="skill-list">
+                        <span class="skill-badge">pandas</span>
+                        <span class="skill-badge">numpy</span>
+                        <span class="skill-badge">matplotlib</span>
+                        <span class="skill-badge">seaborn</span>
+                        <span class="skill-badge">Statistical Analysis</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Tools & Platforms</h3>
+                    <div class="skill-list">
+                        <span class="skill-badge">Git</span>
+                        <span class="skill-badge">GitHub</span>
+                        <span class="skill-badge">Jupyter</span>
+                        <span class="skill-badge">SUMO</span>
+                        <span class="skill-badge">LaTeX</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <h2>Education</h2>
+            
+            <div class="education-timeline">
+                <div class="education-item">
+                    <div class="education-header">
+                        <h3>B.Tech - Artificial Intelligence and Data Science</h3>
+                        <span class="education-year">2024 - 2028</span>
+                    </div>
+                    <p class="education-institution">Amrita Vishwa Vidyapeetham, Coimbatore</p>
+                    <p class="education-details">SGPA: 7.92 (Sem 1), 8.0 (Sem 2) • Currently 4th Semester</p>
+                    <p class="education-coursework"><strong>Coursework:</strong> Computer Networks, Operating Systems, Network Security, Data Structures, Machine Learning, Software Engineering</p>
+                </div>
+
+                <div class="education-item">
+                    <div class="education-header">
+                        <h3>Intermediate (12th Grade)</h3>
+                        <span class="education-year">2024</span>
+                    </div>
+                    <p class="education-institution">Telangana Board of Intermediate Education, Hyderabad</p>
+                    <p class="education-details">Grade: A • Marks: 873/1000 (87.3%)</p>
+                </div>
+
+                <div class="education-item">
+                    <div class="education-header">
+                        <h3>Secondary School Certificate (SSC)</h3>
+                        <span class="education-year">2022</span>
+                    </div>
+                    <p class="education-institution">Board of Secondary Education, Telangana, Hyderabad</p>
+                    <p class="education-details">CGPA: 10.0/10.0 • All Subjects: A1 Grade</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>+91-9441321662</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p><a href="mailto:mspb23012007@gmail.com">mspb23012007@gmail.com</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Location</h3>
+                            <p>Hyderabad, Telangana, India</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <i class="fas fa-graduation-cap"></i>
+                        <div>
+                            <h3>Roll Number</h3>
+                            <p>CB.SC.U4AIE24029</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-cta">
+                    <p>I'm always interested in learning about new projects and opportunities. Feel free to reach out!</p>
+                    <a href="mailto:mspb23012007@gmail.com" class="btn btn-primary">Send me an Email</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Mamidala Som Praneeth Babu. All rights reserved.</p>
+            <p>Built with HTML, CSS & passion for technology</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
